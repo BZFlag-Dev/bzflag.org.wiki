@@ -1,0 +1,33 @@
+# Contributing
+
+## Reporting Bugs/Issues
+
+The [issue tracker](https://github.com/BZFlag-Dev/bzflag.org/issues) can be used to report issues with the website.
+
+## Contributing Changes
+
+With Git and GitHub, contributing to a project is reasonably easy, but we'll try to walk you through best practices. This will allow you to work on multiple independent changes at the same time, keeping them in separate branches. The example below assumes you want to contribute to the **redesign** branch and creates a new branch called **documentation/flags** in your fork.
+
+1. You will need to fork our GitHub repository the first time you want to contribute changes. You can use this same fork for later changes. Sign in to your GitHub account, go to our <a href="https://github.com/BZFlag-Dev/bzflag.org">GitHub repository</a>, and click the Fork button.
+2. Now that you have a fork of our code, you need to clone it to your computer so you can work on it. Run:<br /><code>git clone https://github.com/YourUserName/bzflag.org</code>
+3. In order to later merge changes from our official repository, add an upstream remote:<br /><code>git remote add upstream https://github.com/BZFlag-Dev/bzflag.org</code>
+4. Next, check out the upstream branch you are intending to submit changes to.<br><code>git checkout **redesign**</code>
+5. **Do not** work directly in the branches that the official repository has created (such as master or redesign). Instead, create your own branches that describe the change you are trying to make. For instance, if you were trying to write additional flag documentation, your branch could be called **documentation/flags**. Create and checkout that new branch with:<br />`git checkout -b **documentation/flags**`
+6. Now make changes to files and then <code>git add **FilesYouModified**</code> to stage the changes.
+7. Once you have some changes staged, you can commit those changes to your local clone. An editor will appear where you can write a message that describes the changes you have made.<br /><code>git commit</code>
+8. Once you have one or more commits applied to your branch, you can push these changes back up to your fork on GitHub.<br /><code>git push -u origin **documentation/flags**</code>
+9. You can repeat the process of editing files, committing, and pushing until you are ready to submit your changes back to the official repository. For this, you would create a pull request on github. After creating a pull request, you can continue to push new changes to your branch and this will update the changes on the PR.
+
+## Keeping your fork in sync
+
+As new changes are pushed to the official BZFlag project repositories, your fork will become outdated.  The steps below will allow you to update your fork and bring in any new changes. The branches **redesign** and **documentation/flags** below are examples, with documentation/flags being a branch off of redesign. If you are working with another base branch, such as 2.4, or you want to update multiple branches in your fork, adjust as necessary.
+
+
+1. Checkout the branch name matching the upstream branch you would like to update<br /><code>git checkout **redesign**</code>
+2. Fetch upstream changes<br /><code>git fetch upstream</code>
+3. Merge upstream changes into your fork<br /><code>git merge --ff-only upstream/**redesign**</code>
+4. Push new changes to your fork<br /><code>git push origin **redesign**</code>
+5. Checkout your branch you wish to merge changes into<br /><code>git checkout **documentation/flags**</code>
+6. Rebase your branch against the branch it is based on<br /><code>git rebase **redesign**</code>
+6. If there are any conflicts, you must resolve those.
+7. Push the rebased branch<br /><code>git push --force origin **documentation/flags**</code>
