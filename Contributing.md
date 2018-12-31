@@ -1,5 +1,9 @@
 # Contributing
 
+## Getting Help
+
+The developers hang out in the #bzflag channel on irc.freenode.net, which you can join with either a normal IRC client or [Freenode's web IRC client](https://webchat.freenode.net/?channels=bzflag).  There you will find the main website developers: blast and allejo.
+
 ## Reporting Bugs/Issues
 
 The [issue tracker](https://github.com/BZFlag-Dev/bzflag.org/issues) can be used to report issues with the website.
