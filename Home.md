@@ -1,1 +1,3 @@
-Welcome to the bzflag.org wiki!
+The bzflag.org website uses a static site generator called [Stakx](https://stakx.io/).  We use a combination of Twig templates, YAML/JSON data files, SCSS, Markdown documents, and other assets to generate a publishable static site.
+
+We are currently in the process of a major redesign, being done in the 'redesign' branch of the project. If you wish to [[contribute|Contributing]] with writing documentation or helping with other aspects, we'd be more than welcome to help you learn how.
