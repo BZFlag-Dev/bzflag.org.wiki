@@ -37,8 +37,13 @@ As new changes are pushed to the official BZFlag project repositories, your fork
 
 ## More Information
 
-GitHub has some documentation and guides for working with repositories.
+GitHub has some documentation and guides for forking GitHub repositories.
 * [Fork a repo](https://help.github.com/articles/fork-a-repo/)
 * [Forking projects](https://guides.github.com/activities/forking/)
+
+There are various sites with tutorials and information about using Git:
+* [Resources to learn Git (GitHub)](https://try.github.io/)
+* [GitHub Guides](https://guides.github.com/)
+* [Learn Git (Code Academy)](https://www.codecademy.com/learn/learn-git)
 
 There's also an online interactive site called [Learn Git Branching](https://learngitbranching.js.org/).
