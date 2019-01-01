@@ -37,7 +37,7 @@ As new changes are pushed to the official BZFlag project repositories, your fork
 
 ## More Information
 
-GitHub has some documentation and guides for forking GitHub repositories.
+GitHub has some documentation and guides for forking GitHub repositories:
 * [Fork a repo](https://help.github.com/articles/fork-a-repo/)
 * [Forking projects](https://guides.github.com/activities/forking/)
 
