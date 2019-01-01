@@ -10,13 +10,13 @@ The [issue tracker](https://github.com/BZFlag-Dev/bzflag.org/issues) can be used
 
 ## Contributing Changes
 
-With Git and GitHub, contributing to a project is reasonably easy, but we'll try to walk you through best practices. This will allow you to work on multiple independent changes at the same time, keeping them in separate branches. The example below assumes you want to contribute to the **redesign** branch and creates a new branch called **documentation/flags** in your fork.
+With Git and GitHub, contributing to a project is reasonably easy, but we'll try to walk you through best practices. This will allow you to work on multiple independent changes at the same time, keeping them in separate "topic branches". The example below assumes you want to contribute to the **redesign** branch and creates a new branch called **documentation/flags** in your fork.
 
 1. You will need to fork our GitHub repository the first time you want to contribute changes. You can use this same fork for later changes. Sign in to your GitHub account, go to our <a href="https://github.com/BZFlag-Dev/bzflag.org">GitHub repository</a>, and click the Fork button.
 2. Now that you have a fork of our code, you need to clone it to your computer so you can work on it. Run:<br /><code>git clone https://github.com/YourUserName/bzflag.org</code>
 3. In order to later merge changes from our official repository, add an upstream remote:<br /><code>git remote add upstream https://github.com/BZFlag-Dev/bzflag.org</code>
 4. Next, check out the upstream branch you are intending to submit changes to.<br><code>git checkout **redesign**</code>
-5. **Do not** work directly in the branches that the official repository has created (such as master or redesign). Instead, create your own "topic branch" that describe the change you are trying to make. For instance, if you were trying to write additional flag documentation, your branch could be called **documentation/flags**. Create and checkout that new branch with:<br /><code>git checkout -b **documentation/flags**</code>
+5. **Do not** work directly in the branches that the official repository has created (such as master or redesign). Instead, create your own topic branch that describes the change you are trying to make. For instance, if you were trying to write additional flag documentation, your branch could be called **documentation/flags**. Create and checkout that new branch with:<br /><code>git checkout -b **documentation/flags**</code>
 6. Now make changes to files and then <code>git add **FilesYouModified**</code> to stage the changes.
 7. Once you have some changes staged, you can commit those changes to your local clone. An editor will appear where you can write a message that describes the changes you have made.<br /><code>git commit</code>
 8. Once you have one or more commits applied to your branch, you can push these changes back up to your fork on GitHub.<br /><code>git push -u origin **documentation/flags**</code>
