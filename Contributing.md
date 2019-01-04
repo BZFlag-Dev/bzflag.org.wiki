@@ -12,10 +12,10 @@ The [issue tracker](https://github.com/BZFlag-Dev/bzflag.org/issues) can be used
 
 With Git and GitHub, contributing to a project is reasonably easy, but we'll try to walk you through best practices. This will allow you to work on multiple independent changes at the same time, keeping them in separate "topic branches". The example below assumes you want to contribute to the **redesign** branch and creates a new branch called **documentation/flags** in your fork.
 
-1. You will need to fork our GitHub repository the first time you want to contribute changes. You can use this same fork for later changes. Sign in to your GitHub account, go to our <a href="https://github.com/BZFlag-Dev/bzflag.org">GitHub repository</a>, and click the Fork button.
-1. Now that you have a fork of our code, you need to clone it to your computer so you can work on it. Run:<br /><code>git clone https://github.com/YourUserName/bzflag.org</code>
+1. You will need to fork our GitHub repository the first time you want to contribute changes. You can use this same fork for later changes. Sign in to your GitHub account, go to our [GitHub repository](https://github.com/BZFlag-Dev/bzflag.org), and click the Fork button.
+1. Now that you have a fork of our code, you need to clone it to your computer so you can work on it. Run:<br /><code>git clone ht<span></span>tps://github.com/**YourUserName**/bzflag.org</code>
 1. You will be working from within the `bzflag.org` directory from now on. Run:<br /><code>cd bzflag.org</code>
-1. In order to later merge changes from our official repository, add an upstream remote:<br /><code>git remote add upstream https://github.com/BZFlag-Dev/bzflag.org</code>
+1. In order to later merge changes from our official repository, add an upstream remote:<br /><code>git remote add upstream ht<span></span>tps://github.com/BZFlag-Dev/bzflag.org</code>
 1. Next, check out the upstream branch you are intending to submit changes to.<br><code>git checkout **redesign**</code>
 1. **Do not** work directly in the branches that the official repository has created (such as master or redesign). Instead, create your own topic branch that describes the change you are trying to make. For instance, if you were trying to write additional flag documentation, your branch could be called **documentation/flags**. Create and checkout that new branch with:<br /><code>git checkout -b **documentation/flags**</code>
 1. Now make changes to files and then <code>git add **FilesYouModified**</code> to stage the changes.
@@ -39,12 +39,12 @@ As new changes are pushed to the official BZFlag project repositories, your fork
 ## More Information
 
 GitHub has some documentation and guides for forking GitHub repositories:
-* [Fork a repo](https://help.github.com/articles/fork-a-repo/)
-* [Forking projects](https://guides.github.com/activities/forking/)
+* <a href="https://help.github.com/articles/fork-a-repo/" rel="nofollow">Fork a repo</a>
+* <a href="https://guides.github.com/activities/forking/" rel="nofollow">Forking projects</a>
 
 There are various sites with tutorials and information about using Git:
-* [Resources to learn Git (GitHub)](https://try.github.io/)
-* [GitHub Guides](https://guides.github.com/)
-* [Learn Git (Code Academy)](https://www.codecademy.com/learn/learn-git)
+* <a href="https://try.github.io/" rel="nofollow">Resources to learn Git (GitHub)</a>
+* <a href="https://guides.github.com/" rel="nofollow">GitHub Guides</a>
+* <a href="https://www.codecademy.com/learn/learn-git" rel="nofollow">Learn Git (Code Academy)</a>
 
-There's also an online interactive site called [Learn Git Branching](https://learngitbranching.js.org/).
+There's also an online interactive site called <a href="https://learngitbranching.js.org/" rel="nofollow">Learn Git Branching</a>.
